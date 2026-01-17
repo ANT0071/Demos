@@ -6,7 +6,7 @@
     "html-webpack-plugin": "^5.6.0",
     "ts-loader": "^9.5.1",
     "typescript": "^5.5.2",
-    "webpack": "^5.92.1",
+    "webpack": "^5.101.0",
     "webpack-cli": "^5.1.4",
     "webpack-merge": "^5.10.0",
     "@microsoft/edge-devtools-crash-analyzer-support": "^1.0.0"
